@@ -1,0 +1,29 @@
+
+/* Force header action icons to be visible in all themes */
+.header-action-icon {
+  color: #e5e7eb !important;
+  stroke: #e5e7eb !important;
+}
+/* Override Bootstrap's header display:block to allow flex layouts */
+header {
+  display: flex !important;
+}
+
+/* Override legacy body color (#777) so Tailwind/React classes take effect */
+body {
+  color: inherit !important;
+}
+
+/* Force lucide SVG icons in the header navbar to be white
+   (legacy CSS body{color:#777} bleeds into currentColor) */
+header svg {
+  stroke: currentColor !important;
+  color: inherit !important;
+}
+
+/* Lighten dropdown background and force text/icon color in dark mode */
+.header-dropdown, .header-dropdown * {
+  background-color: #23272f !important;
+  color: #e5e7eb !important;
+  stroke: #e5e7eb !important;
+}

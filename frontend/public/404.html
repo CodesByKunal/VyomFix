@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VyomFix</title>
+    <!--
+      This file is served by Apache/GitHub Pages when a direct URL like
+      /admin/dashboard is requested and the file doesn't exist on disk.
+      The script below redirects to index.html while preserving the path
+      so React Router can handle the route correctly.
+    -->
+    <script>
+        // Encode the full path into a query string, then redirect to /
+        var l = window.location;
+        l.replace(
+            l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+            l.pathname.split('/').slice(0, 1).join('/') +
+            '/?p=' + encodeURIComponent(l.pathname + l.search) +
+            (l.hash ? '&h=' + encodeURIComponent(l.hash) : '')
+        );
+    </script>
+</head>
+
+<body>
+    <!-- This page is only shown briefly before the redirect fires. -->
+    <noscript>Redirecting&hellip;</noscript>
+</body>
+
+</html>
